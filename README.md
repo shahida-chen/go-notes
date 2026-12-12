@@ -1,6 +1,6 @@
 # 奶茶 GO 不理
 
-Jian 的 Go 學習筆記，奶茶陪讀版。用 Astro Starlight 打造的電子書網站。
+奶茶的學習筆記。奶茶 GO 不理，奶茶陪你 GO。用 Astro Starlight 打造的電子書網站：https://shahida-chen.github.io/go-notes/
 
 ## 開發
 
