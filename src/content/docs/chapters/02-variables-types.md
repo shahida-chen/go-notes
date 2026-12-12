@@ -20,8 +20,8 @@ isOpen := true    // bool
 
 | 分類 | 型別 |
 | --- | --- |
-| 有號整數 | `int`、`int8`、`int16`、`int32`、`int64` |
-| 無號整數 | `uint`、`uint8`、`uint16`、`uint32`、`uint64` |
+| 整數（有號整數） | `int`、`int8`、`int16`、`int32`、`int64` |
+| 正整數（無號整數） | `uint`、`uint8`、`uint16`、`uint32`、`uint64` |
 | 浮點數 | `float32`、`float64` |
 | 字串 | `string` |
 | 布林 | `bool` |
