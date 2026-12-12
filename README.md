@@ -14,3 +14,7 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## 修改紀錄
+
+- 2026-12-13：倉庫 About 介紹由「Jian 的 Go 學習筆記 — 用 Astro Starlight 打造的電子書」改為「奶茶的 Go 學習筆記 — 用 Astro Starlight 打造的電子書」。
